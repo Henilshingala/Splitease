@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120"
+    android:tint="@color/on_surface_variant">
+    
+    <!-- Group of people icon -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M30,45c5.5,0 10,-4.5 10,-10s-4.5,-10 -10,-10s-10,4.5 -10,10S24.5,45 30,45zM90,45c5.5,0 10,-4.5 10,-10s-4.5,-10 -10,-10s-10,4.5 -10,10S84.5,45 90,45zM60,50c6.6,0 12,-5.4 12,-12s-5.4,-12 -12,-12s-12,5.4 -12,12S53.4,50 60,50z"/>
+    
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M30,50c-7.3,0 -22,3.7 -22,11v9h44v-9C52,53.7 37.3,50 30,50zM90,50c-7.3,0 -22,3.7 -22,11v9h44v-9C112,53.7 97.3,50 90,50zM60,55c-8.8,0 -26,4.4 -26,13v12h52V68C86,59.4 68.8,55 60,55z"/>
+    
+</vector>

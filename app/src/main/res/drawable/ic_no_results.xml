@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100"
+    android:tint="@color/on_surface_variant">
+    
+    <!-- Empty folder icon -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M80,25H45l-5,-5H20c-2.76,0 -5,2.24 -5,5v50c0,2.76 2.24,5 5,5h60c2.76,0 5,-2.24 5,-5V30C85,27.24 82.76,25 80,25zM80,75H20V30h60V75z"/>
+    
+    <!-- Question mark -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M50,40c-2.76,0 -5,2.24 -5,5v5h5v-5c0,-1.38 1.12,-2.5 2.5,-2.5s2.5,1.12 2.5,2.5c0,1.38 -1.12,2.5 -2.5,2.5h-2.5v7.5h5c2.76,0 5,-2.24 5,-5C60,44.48 55.52,40 50,40z"/>
+    
+    <!-- Dot for question mark -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M47.5,57.5h5v5h-5z"/>
+    
+</vector>

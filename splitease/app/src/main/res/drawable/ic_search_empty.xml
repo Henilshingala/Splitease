@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100"
+    android:tint="@color/on_surface_variant">
+    
+    <!-- Magnifying glass -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M40,20c11.05,0 20,8.95 20,20s-8.95,20 -20,20s-20,-8.95 -20,-20S28.95,20 40,20zM40,25c-8.28,0 -15,6.72 -15,15s6.72,15 15,15s15,-6.72 15,-15S48.28,25 40,25z"/>
+    
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M55,55l3.54,3.54l15.92,15.92l-3.54,3.54l-15.92,-15.92z"/>
+    
+</vector>

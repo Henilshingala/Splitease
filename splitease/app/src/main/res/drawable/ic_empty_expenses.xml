@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100"
+    android:tint="@color/on_surface_variant">
+    
+    <!-- Receipt icon -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,10h60v5H20z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,20h40v5H20z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,30h50v5H20z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M15,5h70c2.76,0 5,2.24 5,5v70c0,2.76 -2.24,5 -5,5H15c-2.76,0 -5,-2.24 -5,-5V10c0,-2.76 2.24,-5 5,-5zM15,10v70h70V10H15z"/>
+    
+</vector>
