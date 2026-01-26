@@ -463,7 +463,7 @@ Refer to `FIREBASE_SETUP.md` for:
 
 ![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se1.jpeg)
 
-![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se12.jpeg)
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se2.jpeg)
 
 ![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se3.jpeg)
 
@@ -476,3 +476,23 @@ Refer to `FIREBASE_SETUP.md` for:
 ![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se7.jpeg)
 
 ![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se8.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se9.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se10.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se11.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se12.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se13.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se14.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se15.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se16.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se17.jpeg)
+
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se18.jpeg)
