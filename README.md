@@ -461,4 +461,4 @@ Refer to `FIREBASE_SETUP.md` for:
 
 ## 📸 Output
 
-(https://github.com/Henilshingala/Output-images/blob/master/splitease/se1.jpeg)
+![Splash Screen](https://github.com/Henilshingala/Output-images/blob/master/splitease/se1.jpeg)
