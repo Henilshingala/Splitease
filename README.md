@@ -458,3 +458,7 @@ Refer to `FIREBASE_SETUP.md` for:
 **Status**: Under Development / Active
 
 **🎯 Mission**: Make splitting bills and tracking shared expenses effortless and fair for everyone!
+
+## 📸 Output
+
+(https://github.com/Henilshingala/Output-images/blob/master/splitease/se1.jpeg)
